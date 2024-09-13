@@ -3,6 +3,11 @@ Cho phép đào tạo một mẫu để định vị trong hình ảnh thời gi
 
 ![PMAlign Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/pmalign/pmalign-edit-control-intro.png)
 
+> ## Fit Line Tool
+Công cụ này lấy một tập hợp các điểm đầu vào và trả về đường thẳng phù hợp nhất với các điểm đầu vào đó trong khi tạo ra lỗi bình phương trung bình căn bậc hai (RMSError) nhỏ nhất. Fit Line Tool yêu cầu tối thiểu hai điểm đầu vào.
+
+![Fit Line Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/fit-line/fit-line-whole-control.png)
+
 > ## Caliper Tool
 CaliperTool được sử dụng để đo chiều rộng của đối tượng, vị trí của các cạnh hoặc đặc điểm, cũng như vị trí và khoảng cách của các cặp cạnh trong hình ảnh.
 
@@ -58,11 +63,6 @@ Sử dụng Find Line Tool để cấu hình một loạt công cụ Caliper tr�
 Công cụ này lấy một tập hợp các điểm đầu vào và trả về hình tròn phù hợp nhất với các điểm đầu vào đó trong khi tạo ra lỗi bình phương trung bình căn bậc hai (RMSError) nhỏ nhất. Fit Circle Tool yêu cầu tối thiểu ba điểm đầu vào.
 
 ![Fit Circle Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/fit-circle/fit-circle-whole-edit-control.png)
-
-> ## Fit Line Tool
-Công cụ này lấy một tập hợp các điểm đầu vào và trả về đường thẳng phù hợp nhất với các điểm đầu vào đó trong khi tạo ra lỗi bình phương trung bình căn bậc hai (RMSError) nhỏ nhất. Fit Line Tool yêu cầu tối thiểu hai điểm đầu vào.
-
-![Fit Line Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/fit-line/fit-line-whole-control.png)
 
 > ## Fit Ellipse Tool
 Công cụ này lấy một tập hợp các điểm đầu vào và trả về hình elip phù hợp nhất với các điểm đầu vào đó trong khi tạo ra lỗi bình phương trung bình căn bậc hai (RMSError) nhỏ nhất. Fit Ellipse Tool yêu cầu tối thiểu năm điểm đầu vào.
