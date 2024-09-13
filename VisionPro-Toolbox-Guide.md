@@ -1,3 +1,8 @@
+> ## Image Convert Tool
+Image Convert Tool cung cấp giao diện người dùng đồ họa cho API ImageConvertTool, được sử dụng để chuyển đổi hình ảnh từ định dạng này sang định dạng khác.
+
+![Image Convert Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/image-convert/image-convert-whole-control.png)
+
 > ## PMAlign Tool
 Cho phép đào tạo một mẫu để định vị trong hình ảnh thời gian chạy. Việc tìm kiếm có thể bị hạn chế bởi một vùng tìm kiếm tùy chọn trong hình ảnh đầu vào.
 
@@ -83,11 +88,6 @@ Sử dụng Histogram Tool để tạo ra sự phân bố các giá trị cườ
 ID Tool cung cấp giao diện người dùng đồ họa cho API IDTool, được sử dụng để định vị và giải mã các ký hiệu 1D và 2D. ID Tool nhận dạng 15 ký hiệu khác nhau, bao gồm Mã 39, Mã 128, UPC/EAN và Ma trận dữ liệu.
 
 ![ID Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/id/id-tool-whole-control.png)
-
-> ## Image Convert Tool
-Image Convert Tool cung cấp giao diện người dùng đồ họa cho API ImageConvertTool, được sử dụng để chuyển đổi hình ảnh từ định dạng này sang định dạng khác.
-
-![Image Convert Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/image-convert/image-convert-whole-control.png)
 
 > ## Image Sharpness Tool
 Sử dụng để đo độ sắc nét của hình ảnh được đo bằng các giá trị xám của các điểm ảnh liền kề. Công cụ trả về điểm sắc nét có thể so sánh với các hình ảnh khác của cùng một cảnh với các thiết lập khác nhau cho tiêu điểm ống kính. Các ứng dụng thị giác sử dụng công cụ Độ sắc nét của hình ảnh để tạo ra thiết lập tiêu điểm tốt nhất cho một cảnh cụ thể của đối tượng đang được kiểm tra.
