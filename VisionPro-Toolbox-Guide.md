@@ -3,10 +3,10 @@ Cho phép đào tạo một mẫu để định vị trong hình ảnh thời gi
 
 ![PMAlign Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/pmalign/pmalign-edit-control-intro.png)
 
-> ## Fit Line Tool
-Công cụ này lấy một tập hợp các điểm đầu vào và trả về đường thẳng phù hợp nhất với các điểm đầu vào đó trong khi tạo ra lỗi bình phương trung bình căn bậc hai (RMSError) nhỏ nhất. Fit Line Tool yêu cầu tối thiểu hai điểm đầu vào.
+> ## Fixture Tool
+Fixture Tool dùng để tạo không gian tọa độ mới dựa trên tính năng tìm thấy trong hình ảnh thời gian chạy. Các công cụ Vision được thêm vào hệ tọa độ mới này sẽ phân tích các phần chính xác của hình ảnh bất kể đối tượng đang kiểm tra thay đổi vị trí, xoay hay thay đổi tỷ lệ như thế nào. 
 
-![Fit Line Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/fit-line/fit-line-whole-control.png)
+![Fixture Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/fixture/fixture-a.png)
 
 > ## Caliper Tool
 CaliperTool được sử dụng để đo chiều rộng của đối tượng, vị trí của các cạnh hoặc đặc điểm, cũng như vị trí và khoảng cách của các cặp cạnh trong hình ảnh.
@@ -69,10 +69,10 @@ Công cụ này lấy một tập hợp các điểm đầu vào và trả về 
 
 ![Fit Ellipse Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/fit-ellipse/fit-ellipse-whole-control.png)
 
-> ## Fixture Tool
-Fixture Tool dùng để tạo không gian tọa độ mới dựa trên tính năng tìm thấy trong hình ảnh thời gian chạy. Các công cụ Vision được thêm vào hệ tọa độ mới này sẽ phân tích các phần chính xác của hình ảnh bất kể đối tượng đang kiểm tra thay đổi vị trí, xoay hay thay đổi tỷ lệ như thế nào. 
+> ## Fit Line Tool
+Công cụ này lấy một tập hợp các điểm đầu vào và trả về đường thẳng phù hợp nhất với các điểm đầu vào đó trong khi tạo ra lỗi bình phương trung bình căn bậc hai (RMSError) nhỏ nhất. Fit Line Tool yêu cầu tối thiểu hai điểm đầu vào.
 
-![Fixture Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/fixture/fixture-a.png)
+![Fit Line Tool](https://support.cognex.com/docs/vpromx_1000/web/en/visionpro/Content/Images/control-reference/fit-line/fit-line-whole-control.png)
 
 > ## Histogram Tool
 Sử dụng Histogram Tool để tạo ra sự phân bố các giá trị cường độ pixel trong các hình ảnh thu được. Công cụ này tính toán các phép đo thống kê cơ bản của các pixel trong một hình ảnh như giá trị trung bình và trung vị, độ lệch chuẩn và phương sai. Công cụ này cũng có thể hiển thị biểu diễn đồ họa của histogram hình ảnh làm nổi bật các kết quả riêng lẻ như giá trị trung bình và trung vị của dữ liệu histogram.
