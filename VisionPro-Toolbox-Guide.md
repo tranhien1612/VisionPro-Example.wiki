@@ -1,5 +1,3 @@
-# VisionPro Toolbox Guide
-
 > ## PMAlign Tool
 Cho phép đào tạo một mẫu để định vị trong hình ảnh thời gian chạy. Việc tìm kiếm có thể bị hạn chế bởi một vùng tìm kiếm tùy chọn trong hình ảnh đầu vào.
 
